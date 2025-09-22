@@ -1,0 +1,3 @@
+id,username,password_hash,is_parent,weekly_points,current_points,total_tv_time,total_mobile_time,display_pic
+1,parent,scrypt:32768:8:1$zmAqY8gvujqVtn4a$d4eeea386fc19035df98934749d43c3ab2f648372254981f96a0ee526ddb5304c08c87e2b12ac10406cc20c01158a7109235141df09a4a679c5235bc24a4293a,True,0,0,0,0,static/uploads/default_user.png
+2,Nabiha,scrypt:32768:8:1$9OuGXI3eLbmmRsCv$536b79f5a1645a90b3b8a8ec6c9030ad916e0384c533e8a38ee02b03ed7ea797cb5a9e81ff3062bf248d904783771315b0cff0f1d1e143eb6690a9e843e6991e,False,50,30,6,4,static/uploads/profile_2_M1.png

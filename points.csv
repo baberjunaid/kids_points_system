@@ -1,0 +1,5 @@
+id,user_id,points,reason,image_path,timestamp,created_by,transaction_type
+1,2,-4,Converted to 4 minutes of mobile time,,2025-09-22T18:28:37.686440,2,screen_time_conversion
+2,2,-6,Converted to 6 minutes of tv time,,2025-09-22T18:28:46.830242,2,screen_time_conversion
+3,2,-10,"not reading
+",,2025-09-22T18:31:14.916871,1,point_adjustment
